@@ -14,7 +14,7 @@ permissions:
 concurrency:
   group: radar-cnpj-sync-worker
   cancel-in-progress: false
-
+ 
 jobs:
   worker:
     if: github.repository == 'beatrizmoreira190/radar-crm'
